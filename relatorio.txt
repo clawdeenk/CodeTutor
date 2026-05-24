@@ -1,0 +1,24 @@
+**Reflexão Escrita: Construção do Agente CodeTutor**
+**Atividade de Ingresso para o Grupo de Estudos de IA**
+
+**Declaração de Transparência**
+De acordo com as regras de ética da atividade, eu declaro que usei a inteligência artificial do Google Gemini para me ajudar a criar o código em Python, ajustar os problemas do computador e melhorar as regras do sistema. Mas eu garanto que o entendimento completo e a lógica final deste projeto foram feitos por mim.
+
+**1. Decisões sobre o design das instruções**
+Eu escolhi a área da Educação e decidi criar um tutor para ajudar em programação competitiva e tarefas sobre estrutura de dados. Escolhi esse tema porque aprender a programar é algo bem difícil para mim. Então pensei que seria bom ter uma ferramenta inspirada em sites de desafios como o Codeforces e o Beecrowd para ajudar tanto a mim quanto a outras pessoas que estão começando.
+
+Durante esse trabalho, as minhas maiores dificuldades não foram apenas criar as instruções. Eu tive muitos problemas técnicos para arrumar o ambiente no Windows, como gerenciar as variáveis e os arquivos que o sistema operacional deixava escondidos. Além disso, tive o desafio normal de aprender a mexer com Python e entender como enviar as mensagens para a inteligência artificial.
+
+Sobre as instruções do sistema, a parte mais complicada foi criar a personalidade do agente e colocar os exemplos práticos. O meu objetivo era fazer o agente ser didático sem dar a resposta pronta logo de cara. Para melhorar esse comportamento, eu testei novas técnicas. Eu usei títulos claros para separar a explicação de quem o agente é das regras de como ele deve agir. Isso ajudou o modelo a não se confundir. Eu também usei a técnica de cadeia de pensamento nos exemplos de conversa. Isso serviu para mostrar ao agente como ele deve raciocinar antes de falar, fazendo perguntas em vez de dar o código direto.
+
+**2. O que funcionou e o que não funcionou**
+Sobre as conversas com o agente, uma coisa que deu muito certo foi o controle do assunto e a recusa de temas que não fazem parte do objetivo. Isso atendeu muito bem o que a atividade pediu. Por exemplo, quando o usuário pediu uma receita de bolo de cenoura, o agente respondeu dizendo que é um mentor de programação e que não poderia ajudar com receitas, mas estava pronto para resolver problemas de lógica. Essa proteção deu certo por causa das regras que escrevi na parte sobre o que o agente não deve fazer.
+
+Por outro lado, algumas coisas não funcionaram bem no começo. O agente era muito permissivo e entregava o código de programação direto quando o usuário perguntava algo como descobrir se um número é par. Isso estragava a ideia de um tutor de verdade. Para corrigir isso, mudei as regras proibindo o agente de dar respostas prontas.
+
+Outro ponto importante que não funcionou foi a criação de uma memória permanente. Eu não consegui fazer com que o agente guardasse as conversas de forma persistente. A memória dele só funciona enquanto a conversa atual está acontecendo na tela. Se você fechar o programa e abrir de novo, ele esquece tudo o que foi dito antes. Além disso, em algumas perguntas muito específicas, o agente falhou e mostrou todo o passo do pensamento dele na tela, exibindo as marcas de texto internas que deveriam ficar escondidas do usuário.
+
+**3. O que seria feito com mais tempo**
+Se eu tivesse mais uma semana para melhorar o projeto, a minha principal meta seria criar um sistema de memória que não fosse apagado ao fechar o terminal. Eu tentaria salvar o histórico das conversas em um arquivo de texto dentro do computador para o agente lembrar do usuário no dia seguinte.
+
+Eu também iria corrigir o problema do vazamento de informações. Ajustaria o código em Python para filtrar o texto e esconder totalmente a parte em que a inteligência artificial está apenas pensando, mostrando para o usuário apenas a resposta final e limpa. Isso deixaria o tutor muito mais parecido com um professor humano de verdade. Por fim, eu usaria esse tempo extra para estudar a biblioteca LangChain que foi sugerida nos materiais de estudo para gerenciar as conversas de um jeito melhor.
